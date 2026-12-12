@@ -1,0 +1,3 @@
+# Companies to never apply to, one per line. Matched against the job's source
+# name and the apply URL's domain. Text after "#" is a note.
+walmart  # recruiter said they don't do TN visas

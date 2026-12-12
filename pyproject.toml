@@ -1,0 +1,28 @@
+[project]
+name = "final-project-cmu"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "datasets>=5.2.0",
+    "fastapi[standard]>=0.162.2",
+    "huggingface-hub>=2.4.0",
+    "playwright>=1.65.2",
+    "pypdf>=7.1.0",
+    "sentence-transformers>=6.3.0",
+    "pyyaml",
+    "openai>=1.40",
+    "google-api-python-client>=2.140",
+    "google-auth-httplib2>=0.2",
+    "google-auth-oauthlib>=1.2",
+    "duckdb>=2.0.1",
+    "python-dotenv>=1.2.4",
+    "dotenv>=0.9.9",
+    "job-application-agent",
+    "scikit-learn>=1.9.1",
+]
+
+[tool.uv.sources]
+job-application-agent = { path = "../job-application-agent" }

@@ -1,0 +1,2018 @@
+[
+  {
+    "text": "Title: #143807 - Senior Full Stack Engineer - Java, React and Python\n\n#143807 - Senior Full Stack Engineer - Java, React and Python",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.021,
+    "correct": true
+  },
+  {
+    "text": "Title: Urgent Hiring \u2013 Principal Azure AI Architect | GenAI, RAG & Agentic AI | Hybrid \u2013 Alpharetta, GA | 15+ Years\n\nUrgent Hiring \u2013 Principal Azure AI Architect | GenAI, RAG & Agentic AI | Hybrid \u2013 Alpharetta, GA | 15+ Years",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8305,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr. Engineer - Mfg. Engg.\n\nSr. Engineer - Mfg. Engg.",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0068,
+    "correct": true
+  },
+  {
+    "text": "Title: Applied Scientist, Life Sciences - Genomics\n\nApplied Scientist, Life Sciences - Genomics",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.914,
+    "correct": true
+  },
+  {
+    "text": "Title: Founding DevOps Engineer\n\nFounding DevOps Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2799,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior QA Engineer\n\nSenior QA Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0769,
+    "correct": false
+  },
+  {
+    "text": "Title: Lead Data Engineer\n\nLead Data Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4046,
+    "correct": true
+  },
+  {
+    "text": "Title: Applied Scientist, Life Sciences - Computational Chemistry\n\nApplied Scientist, Life Sciences - Computational Chemistry",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8889,
+    "correct": true
+  },
+  {
+    "text": "Title: Data Science Intern\n\nData Science Intern",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0699,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer - Consumer Lending (Fintech)\n\nStaff Software Engineer - Consumer Lending (Fintech)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.672,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer (Search Expert) - FIND (m/w/d)\n\nStaff Software Engineer (Search Expert) - FIND (m/w/d)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9817,
+    "correct": true
+  },
+  {
+    "text": "Title: Research Engineer, Notion Labs\n\nResearch Engineer, Notion Labs",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6373,
+    "correct": true
+  },
+  {
+    "text": "Title: Senio Software Engineer\n\nSenio Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2977,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr. Machine Learning Engineer, Autonomy\n\nSr. Machine Learning Engineer, Autonomy",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8944,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior RF Systems Engineer (Prism)\n\nSenior RF Systems Engineer (Prism)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0455,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Project Engineer\n\nSenior Project Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0878,
+    "correct": true
+  },
+  {
+    "text": "Title: Domain Advisor Expert - AI Expertise - Defense & Security\n\nDomain Advisor Expert - AI Expertise - Defense & Security",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0173,
+    "correct": true
+  },
+  {
+    "text": "Title: Data Scientist\n\nData Scientist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8171,
+    "correct": false
+  },
+  {
+    "text": "Title: Machine Learning Engineer \n\nMachine Learning Engineer ",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9757,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Stock Trading App\n\nLead Engineer - Stock Trading App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0018,
+    "correct": true
+  },
+  {
+    "text": "Title: Regional Director, Forward Deployed Engineering - Healthcare and Life Sciences\n\nRegional Director, Forward Deployed Engineering - Healthcare and Life Sciences",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1031,
+    "correct": true
+  },
+  {
+    "text": "Title: Java Backend Software Engineer - Booking team\n\nJava Backend Software Engineer - Booking team",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2615,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer\n\nSoftware Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3549,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Travel FX App\n\nLead Engineer - Travel FX App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0012,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Field Applications Engineer\n\nStaff Field Applications Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2426,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer - Embedded Systems (Cleared)\n\nSoftware Engineer - Embedded Systems (Cleared)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2005,
+    "correct": true
+  },
+  {
+    "text": "Title: Data Platform Engineer\n\nData Platform Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4598,
+    "correct": false
+  },
+  {
+    "text": "Title: Engineering Manager Developer Experience H/F\n\nEngineering Manager Developer Experience H/F",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1709,
+    "correct": true
+  },
+  {
+    "text": "Title: Associate Director, Solutions Engineer - Media and Agency Partnerships\n\nAssociate Director, Solutions Engineer - Media and Agency Partnerships",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0061,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Site Reliability Engineer\n\nSenior Site Reliability Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.5507,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Software Engineer\n\nPrincipal Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1504,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Solutions Architect\n\nSenior Solutions Architect",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2648,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer\n\nStaff Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1261,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Wealth Management App\n\nLead Engineer - Wealth Management App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0009,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Turbomachinery Design Engineer\n\nSenior Turbomachinery Design Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0587,
+    "correct": true
+  },
+  {
+    "text": "Title: Data Engineer 1\n\nData Engineer 1",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1425,
+    "correct": true
+  },
+  {
+    "text": "Title: Data Engineer 5, Global Payment Network\n\nData Engineer 5, Global Payment Network",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1531,
+    "correct": true
+  },
+  {
+    "text": "Title: Embedded Software Engineer\n\nEmbedded Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1026,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Software Engineer\n\nLead Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1206,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer, C++ \n\nSenior Software Engineer, C++ ",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6665,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Engineer, Backend\n\nSenior Engineer, Backend",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9438,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer, Backend - Citymapper\n\nSoftware Engineer, Backend - Citymapper",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8867,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Software Engineer, People Solutions\n\nSenior Software Engineer, People Solutions",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.817,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior DevOps/Azure Platform Engineer\n\nSenior DevOps/Azure Platform Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3909,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Engineer - Process\n\nSenior Engineer - Process",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0886,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Member of Technical Staff - AI Research (SMTS)\n\nSenior Member of Technical Staff - AI Research (SMTS)",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3701,
+    "correct": false
+  },
+  {
+    "text": "Title: Mission Critical Software Engineer (Angular)\n\nMission Critical Software Engineer (Angular)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2312,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Stock Trading App\n\nLead Engineer - Stock Trading App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0018,
+    "correct": true
+  },
+  {
+    "text": "Title: Security Architect, Applied AI\n\nSecurity Architect, Applied AI",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7562,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Manager, Data Science & Analytics, Product Analytics\n\nSenior Manager, Data Science & Analytics, Product Analytics",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6943,
+    "correct": true
+  },
+  {
+    "text": "Title: Intern, Data Scientist - Summer 2027\n\nIntern, Data Scientist - Summer 2027",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3464,
+    "correct": true
+  },
+  {
+    "text": "Title: Domain Advisor Expert \u2013 AI Advisory - Public Sector\n\nDomain Advisor Expert \u2013 AI Advisory - Public Sector",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0662,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer, Backend\n\nSoftware Engineer, Backend",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9,
+    "correct": false
+  },
+  {
+    "text": "Title: Principal Turbomachinery Hydrodynamics Engineer\n\nPrincipal Turbomachinery Hydrodynamics Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0332,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer\n\nStaff Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1261,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer - C++, Linux, Python, Network Security\n\nSoftware Engineer - C++, Linux, Python, Network Security",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2112,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer\n\nSoftware Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3549,
+    "correct": true
+  },
+  {
+    "text": "Title: Forward Deployed Engineering Lead, AI Research\n\nForward Deployed Engineering Lead, AI Research",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7089,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr. Resident Engineer\n\nSr. Resident Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0087,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer - Applications\n\nSenior Software Engineer - Applications",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2364,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Data Engineer\n\nSenior Data Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3594,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Wealth Management App\n\nLead Engineer - Wealth Management App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0009,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Engineer - Buildings (Structures Vertical)\n\nPrincipal Engineer - Buildings (Structures Vertical)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0184,
+    "correct": true
+  },
+  {
+    "text": "Title: Forward Deployed Engineer\n\nForward Deployed Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8153,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr. Security Engineer (Vulnerability Management)\n\nSr. Security Engineer (Vulnerability Management)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0698,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Network Security Engineer\n\nPrincipal Network Security Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.089,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Interconnection Engineer \n\nSenior Interconnection Engineer ",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.04,
+    "correct": true
+  },
+  {
+    "text": "Title: Cloud Engineer \n\nCloud Engineer ",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6764,
+    "correct": false
+  },
+  {
+    "text": "Title: Forward Deployed Engineer - US East Coast\n\nForward Deployed Engineer - US East Coast",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7934,
+    "correct": true
+  },
+  {
+    "text": "Title: Full Stack Engineer (Node.js)-Cortex Team\n\nFull Stack Engineer (Node.js)-Cortex Team",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7038,
+    "correct": true
+  },
+  {
+    "text": "Title: (Senior) Full-Stack Engineer (TypeScript + Kotlin/Java) - Client Alliance (m/f/x)\n\n(Senior) Full-Stack Engineer (TypeScript + Kotlin/Java) - Client Alliance (m/f/x)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.778,
+    "correct": false
+  },
+  {
+    "text": "Title: Staff/Sr Staff Product Engineer\n\nStaff/Sr Staff Product Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1196,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Engineer - Senior ITSM Project Managegr\n\nPrincipal Engineer - Senior ITSM Project Managegr",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0149,
+    "correct": true
+  },
+  {
+    "text": "Title: Conversational Designer - AI Services\n\nConversational Designer - AI Services",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1657,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior GxP & AI Compliance Business Analyst (all gender)\n\nSenior GxP & AI Compliance Business Analyst (all gender)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2867,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Staff Distributed Systems Engineer\n\nSenior Staff Distributed Systems Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0999,
+    "correct": false
+  },
+  {
+    "text": "Title: Principal Data Scientist\n\nPrincipal Data Scientist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.5421,
+    "correct": false
+  },
+  {
+    "text": "Title: Software Engineer (OCBC Securities Projects Delivery)\n\nSoftware Engineer (OCBC Securities Projects Delivery)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3211,
+    "correct": true
+  },
+  {
+    "text": "Title: AI-Native Game Dev or Artist\n\nAI-Native Game Dev or Artist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0091,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer III\n\nSoftware Engineer III",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2012,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Manager, Full-stack Engineer, People Leader (Enterprise Platforms Technology)\n\nSenior Manager, Full-stack Engineer, People Leader (Enterprise Platforms Technology)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4946,
+    "correct": true
+  },
+  {
+    "text": "Title: Consulting Regional Partner Solutions Architect-Canada (West)\n\nConsulting Regional Partner Solutions Architect-Canada (West)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0448,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior AI Engineer\n\nSenior AI Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9472,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior AI Engineer / AI Architect (all gender)\n\nSenior AI Engineer / AI Architect (all gender)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9184,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Engineer, Backend\n\nSenior Engineer, Backend",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9438,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Interconnection Engineer \n\nSenior Interconnection Engineer ",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.04,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Data Engineer 4C\n\nLead Data Engineer 4C",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3281,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior RF Engineer\n\nSenior RF Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0538,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Software Engineer\n\nPrincipal Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1504,
+    "correct": true
+  },
+  {
+    "text": "Title: Executive Assistant to the Chief Technology Officer and Chief AI & Data Officer\n\nExecutive Assistant to the Chief Technology Officer and Chief AI & Data Officer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0308,
+    "correct": true
+  },
+  {
+    "text": "Title: Backend Engineer, Fintech Excellence\n\nBackend Engineer, Fintech Excellence",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8172,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Staff Software Engineer, Agentic Platform\n\nSenior Staff Software Engineer, Agentic Platform",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8467,
+    "correct": true
+  },
+  {
+    "text": "Title: Full Stack Engineer 4\n\nFull Stack Engineer 4",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9901,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr Engineer II, Enterprise AI Platform\n\nSr Engineer II, Enterprise AI Platform",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8986,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer - Fleet Orchestration Data Platform\n\nSoftware Engineer - Fleet Orchestration Data Platform",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0619,
+    "correct": false
+  },
+  {
+    "text": "Title: Data Scientist (All Levels)\n\nData Scientist (All Levels)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4675,
+    "correct": true
+  },
+  {
+    "text": "Title: RevOps (Data & AI Ops)\n\nRevOps (Data & AI Ops)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.453,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Data Engineer 4C\n\nLead Data Engineer 4C",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3281,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead GRC security engineer\n\nLead GRC security engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2031,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer\n\nSenior Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3373,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead GTM Engineer\n\nLead GTM Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1489,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer - C++, Perl & Python\n\nSenior Software Engineer - C++, Perl & Python",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1417,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Consultant.e - Data Scientist (H/F)\n\nSenior Consultant.e - Data Scientist (H/F)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6645,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Stock Trading App\n\nLead Engineer - Stock Trading App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0018,
+    "correct": true
+  },
+  {
+    "text": "Title: Machine Learning Engineer III, Search Relevance\n\nMachine Learning Engineer III, Search Relevance",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9693,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr. Workday Solutions Architect(HCM Core and Advanced Compensation)\n\nSr. Workday Solutions Architect(HCM Core and Advanced Compensation)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2472,
+    "correct": true
+  },
+  {
+    "text": "Title: AI for Biology Fellowship Program\n\nAI for Biology Fellowship Program",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0652,
+    "correct": true
+  },
+  {
+    "text": "Title: Backend Engineer 4A\n\nBackend Engineer 4A",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8792,
+    "correct": true
+  },
+  {
+    "text": "Title: DevOps Engineer\n\nDevOps Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.448,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Full Stack Engineer (Backend oriented) (Bogota)\n\nSenior Full Stack Engineer (Backend oriented) (Bogota)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0328,
+    "correct": true
+  },
+  {
+    "text": "Title: MLOps Engineer Intern\n\nMLOps Engineer Intern",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3213,
+    "correct": false
+  },
+  {
+    "text": "Title: Lead Data Scientist\n\nLead Data Scientist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.5023,
+    "correct": false
+  },
+  {
+    "text": "Title: DevOps Engineer I or II\n\nDevOps Engineer I or II",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1421,
+    "correct": false
+  },
+  {
+    "text": "Title: [Tokyo] Applied AI Architect, Cyber\n\n[Tokyo] Applied AI Architect, Cyber",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8753,
+    "correct": true
+  },
+  {
+    "text": "Title: AI Engineer (m/f/d)\n\nAI Engineer (m/f/d)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9209,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior/Staff Salesforce Engineer\n\nSenior/Staff Salesforce Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1664,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Software Engineer\n\nLead Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1206,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer - Microsoft Dynamics 365FO\n\nSoftware Engineer - Microsoft Dynamics 365FO",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3259,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer\n\nSoftware Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3549,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Water Resources Engineer\n\nSenior Water Resources Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0272,
+    "correct": true
+  },
+  {
+    "text": "Title: MID Java Software Engineer\n\nMID Java Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3077,
+    "correct": true
+  },
+  {
+    "text": "Title: Conversational Designer - AI Services \n\nConversational Designer - AI Services ",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4535,
+    "correct": false
+  },
+  {
+    "text": "Title: Forward Deployed Creatives_Webinars & Events\n\nForward Deployed Creatives_Webinars & Events",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.207,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Engineer, Total Product Support, PECVD\n\nSenior Engineer, Total Product Support, PECVD",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2641,
+    "correct": true
+  },
+  {
+    "text": "Title: Fullstack Software Engineer, Frontend\n\nFullstack Software Engineer, Frontend",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6906,
+    "correct": false
+  },
+  {
+    "text": "Title: Research Scientist\n\nResearch Scientist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3749,
+    "correct": true
+  },
+  {
+    "text": "Title: Associate Director | Faith and AI Coordination Program\n\nAssociate Director | Faith and AI Coordination Program",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0064,
+    "correct": true
+  },
+  {
+    "text": "Title: Consultant AI Delivery & Adoption Coordinator (H/F)\n\nConsultant AI Delivery & Adoption Coordinator (H/F)",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2048,
+    "correct": false
+  },
+  {
+    "text": "Title: Principal Test Engineer\n\nPrincipal Test Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2316,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Solutions Architect\n\nSenior Solutions Architect",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2648,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer, Computer Use Agents\n\nStaff Software Engineer, Computer Use Agents",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3324,
+    "correct": false
+  },
+  {
+    "text": "Title: Staff Platform Engineer\n\nStaff Platform Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.5347,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Software Engineer\n\nSenior Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3373,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Pricing Quality Engineer\n\nSenior Pricing Quality Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1355,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Travel FX App\n\nLead Engineer - Travel FX App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0012,
+    "correct": true
+  },
+  {
+    "text": "Title: Domain Advisor Expert \u2013 AI Advisory - Mill Products and Mining\n\nDomain Advisor Expert \u2013 AI Advisory - Mill Products and Mining",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0563,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr. Engineer, Operations Support 4B\n\nSr. Engineer, Operations Support 4B",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0225,
+    "correct": false
+  },
+  {
+    "text": "Title: WAN & Backbone Senior Network Engineer\n\nWAN & Backbone Senior Network Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0335,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer - Product Consumer (Hybrid)\n\nSoftware Engineer - Product Consumer (Hybrid)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2625,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Testing Engineer (Robotics)\n\nSenior Testing Engineer (Robotics)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2154,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead AI Engineer\n\nLead AI Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9265,
+    "correct": true
+  },
+  {
+    "text": "Title: Manager, AI Ops & Platform Engineering\n\nManager, AI Ops & Platform Engineering",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.661,
+    "correct": true
+  },
+  {
+    "text": "Title: AI Workflow Automation Specialist\n\nAI Workflow Automation Specialist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1257,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer, Performance & Scalability\n\nSenior Software Engineer, Performance & Scalability",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7015,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Mechanisms Engineer\n\nSenior Mechanisms Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1016,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr Avionics Hardware Engineer, Mixed-Signal\n\nSr Avionics Hardware Engineer, Mixed-Signal",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.097,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior IT Solutions Engineer\n\nSenior IT Solutions Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1512,
+    "correct": true
+  },
+  {
+    "text": "Title: IA Data scientist\n\nIA Data scientist",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6507,
+    "correct": true
+  },
+  {
+    "text": "Title: AI-Native Game Dev or Artist\n\nAI-Native Game Dev or Artist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0091,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer\n\nStaff Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1261,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer, Manga (Mobile)\n\nSenior Software Engineer, Manga (Mobile)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3002,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Support Engineer\n\nPrincipal Support Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0675,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Fullstack Engineer, Membership\n\nSenior Fullstack Engineer, Membership",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2962,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Software Engineer (CI/CD Platform)\n\nSenior Software Engineer (CI/CD Platform)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.22,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer, Data Platform\n\nSenior Software Engineer, Data Platform",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9329,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - AI Payments App\n\nLead Engineer - AI Payments App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0018,
+    "correct": true
+  },
+  {
+    "text": "Title: Lecturer/Snr Lecturer (AI, FinTech/Banking & Finance)\n\nLecturer/Snr Lecturer (AI, FinTech/Banking & Finance)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0839,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Consultant.e - AI transformation & strategy (H/F/X)\n\nSenior Consultant.e - AI transformation & strategy (H/F/X)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.674,
+    "correct": false
+  },
+  {
+    "text": "Title: Staff Security Engineer\n\nStaff Security Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1857,
+    "correct": false
+  },
+  {
+    "text": "Title: Staff I Software Engineer - Python/Go (10yrs-15yrs)\n\nStaff I Software Engineer - Python/Go (10yrs-15yrs)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8006,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Reverse Engineer\n\nPrincipal Reverse Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4807,
+    "correct": true
+  },
+  {
+    "text": "Title: SME Computer and Information Research Scientist\n\nSME Computer and Information Research Scientist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1353,
+    "correct": true
+  },
+  {
+    "text": "Title: Payroll & Accounting Specialist (AI First) \n\nPayroll & Accounting Specialist (AI First) ",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8156,
+    "correct": false
+  },
+  {
+    "text": "Title: Lead Data Engineer,  Salesforce Health Insights\n\nLead Data Engineer,  Salesforce Health Insights",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4423,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Partner Solutions Architect\n\nSenior Partner Solutions Architect",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3088,
+    "correct": true
+  },
+  {
+    "text": "Title: AI-Native Game Dev or Artist\n\nAI-Native Game Dev or Artist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0091,
+    "correct": true
+  },
+  {
+    "text": "Title: DevOps Engineer (m/f/d)\n\nDevOps Engineer (m/f/d)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.5174,
+    "correct": true
+  },
+  {
+    "text": "Title: Product Data Scientist\n\nProduct Data Scientist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4817,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Engineer\n\nStaff Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0746,
+    "correct": true
+  },
+  {
+    "text": "Title: Services Sales Expert - AI Expertise\n\nServices Sales Expert - AI Expertise",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0604,
+    "correct": true
+  },
+  {
+    "text": "Title: Domain Advisor Expert \u2013 AI Expertise - Automotive\n\nDomain Advisor Expert \u2013 AI Expertise - Automotive",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.088,
+    "correct": true
+  },
+  {
+    "text": "Title: ServiceNow Platform Engineer\n\nServiceNow Platform Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6246,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Software Engineer, Kubernetes Platform (MKE / k0rdent)\n\nSenior Software Engineer, Kubernetes Platform (MKE / k0rdent)",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4944,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Product Security Engineer, Assessments\n\nSenior Product Security Engineer, Assessments",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3824,
+    "correct": true
+  },
+  {
+    "text": "Title: Channel Solutions Engineer\n\nChannel Solutions Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1127,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer, Platform\n\nSoftware Engineer, Platform",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4616,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Backend Engineer\n\nSenior Backend Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7135,
+    "correct": true
+  },
+  {
+    "text": "Title: Robotics Software Engineer\n\nRobotics Software Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1813,
+    "correct": false
+  },
+  {
+    "text": "Title: Software Engineer, Agent Engine team\n\nSoftware Engineer, Agent Engine team",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6452,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Systems Engineer, Enterprise (UAE)\n\nSenior Systems Engineer, Enterprise (UAE)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1808,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Backend Engineer, Unified Search and Query API\n\nStaff Backend Engineer, Unified Search and Query API",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8565,
+    "correct": true
+  },
+  {
+    "text": "Title: Engineering Manager - AI-Native Email App\n\nEngineering Manager - AI-Native Email App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0006,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Mission Software Engineer, Air Vehicle Autonomy, GenSWE\n\nStaff Mission Software Engineer, Air Vehicle Autonomy, GenSWE",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7854,
+    "correct": false
+  },
+  {
+    "text": "Title: Sr. Power Electronics Engineer, Consumer Hardware & Gateways (Starlink)\n\nSr. Power Electronics Engineer, Consumer Hardware & Gateways (Starlink)",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0375,
+    "correct": false
+  },
+  {
+    "text": "Title: Principal Stress Engineer\n\nPrincipal Stress Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1009,
+    "correct": true
+  },
+  {
+    "text": "Title: Forward Deployed Engineer, Agentic AI (Must be located in PST/CST/MST)\n\nForward Deployed Engineer, Agentic AI (Must be located in PST/CST/MST)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9355,
+    "correct": true
+  },
+  {
+    "text": "Title: AI-Native Data Engineer\n\nAI-Native Data Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.795,
+    "correct": false
+  },
+  {
+    "text": "Title: Applied Scientist, Life Sciences - Small Molecular Design\n\nApplied Scientist, Life Sciences - Small Molecular Design",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.949,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer, Interfaces\n\nSoftware Engineer, Interfaces",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3919,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Consultant Agentic AI Engineer\n\nSenior Consultant Agentic AI Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.944,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer, People Solutions\n\nSenior Software Engineer, People Solutions",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.817,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Python Engineer\n\nSenior Python Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4829,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Wealth Management Apps\n\nLead Engineer - Wealth Management Apps",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0038,
+    "correct": true
+  },
+  {
+    "text": "Title: AI-Native Game Dev or Artist\n\nAI-Native Game Dev or Artist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0091,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Engineer, Backend\n\nSenior Engineer, Backend",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9438,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer, Backend\n\nSenior Software Engineer, Backend",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9362,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Optics Test Engineer (ODVT)\n\nLead Optics Test Engineer (ODVT)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0516,
+    "correct": true
+  },
+  {
+    "text": "Title: Backend Engineer 4A\n\nBackend Engineer 4A",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8792,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Engineer, Backend\n\nSenior Engineer, Backend",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9438,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior AI Infrastructure & Platform Operations Engineer (remote in the EU)\n\nSenior AI Infrastructure & Platform Operations Engineer (remote in the EU)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2082,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Engineer -  Roads, Public Transport, & Greenways (Hybrid Working)\n\nSenior Engineer -  Roads, Public Transport, & Greenways (Hybrid Working)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0095,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Facilities & Infrastructure Engineer \n\nSenior Facilities & Infrastructure Engineer ",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0884,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Supplier Engineer - Metals and Metallurgy\n\nPrincipal Supplier Engineer - Metals and Metallurgy",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0144,
+    "correct": true
+  },
+  {
+    "text": "Title: Assistant Director, Events & Operations | Faith and AI Coordination Program\n\nAssistant Director, Events & Operations | Faith and AI Coordination Program",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0129,
+    "correct": true
+  },
+  {
+    "text": "Title: Associate Software Engineer I\n\nAssociate Software Engineer I",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0596,
+    "correct": true
+  },
+  {
+    "text": "Title: Security and Infrastructure Engineer\n\nSecurity and Infrastructure Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1068,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Cloud Engineer V\n\nSenior Cloud Engineer V",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2145,
+    "correct": true
+  },
+  {
+    "text": "Title: Forward Deployed Engineer (H/F)\n\nForward Deployed Engineer (H/F)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.868,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer-Embedded Software Security\n\nLead Engineer-Embedded Software Security",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0794,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer - Consumer Lending (Fintech)\n\nStaff Software Engineer - Consumer Lending (Fintech)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.672,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Wealth Management App\n\nLead Engineer - Wealth Management App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0009,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer\n\nStaff Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1261,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer\n\nSoftware Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3549,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Project Engineer - Bridge/Highway\n\nSenior Project Engineer - Bridge/Highway",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0177,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Full Stack Engineer (Backend oriented) (CDMX)\n\nSenior Full Stack Engineer (Backend oriented) (CDMX)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1236,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Agent Harness Engineer\n\nSenior Agent Harness Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3216,
+    "correct": false
+  },
+  {
+    "text": "Title: Territory Ecosystem Management - AI Expertise \n\nTerritory Ecosystem Management - AI Expertise ",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1651,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Manager Front-end Engineer\n\nSenior Manager Front-end Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.454,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior QA Engineer\n\nSenior QA Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0769,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Travel FX App\n\nLead Engineer - Travel FX App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0012,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior AI Specialist for Database Management Site Reliability Engineering Team\n\nSenior AI Specialist for Database Management Site Reliability Engineering Team",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4268,
+    "correct": true
+  },
+  {
+    "text": "Title: Forward Deployed Engineering Lead, AI Research\n\nForward Deployed Engineering Lead, AI Research",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7089,
+    "correct": true
+  },
+  {
+    "text": "Title: Machine Learning Engineer\n\nMachine Learning Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9803,
+    "correct": true
+  },
+  {
+    "text": "Title: Forward Deployed Engineering Manager\n\nForward Deployed Engineering Manager",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3787,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Embedded Software Engineer -Advanced Driver Assistance Systems (ADAS)\n\nSenior Embedded Software Engineer -Advanced Driver Assistance Systems (ADAS)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0865,
+    "correct": true
+  },
+  {
+    "text": "Title: Machine Learning Engineer, Autonomy\n\nMachine Learning Engineer, Autonomy",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9305,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Machine Learning Engineering Specialist for HANA Cloud Provisioning and HA/DR (m/f/d)\n\nSenior Machine Learning Engineering Specialist for HANA Cloud Provisioning and HA/DR (m/f/d)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9053,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Robotics Software Engineer, Air Vehicle Autonomy\n\nSenior Robotics Software Engineer, Air Vehicle Autonomy",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4714,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Engineer\n\nStaff Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0746,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Atlassian Cloud Engineer, Confluence & AI Enablement\n\nSenior Atlassian Cloud Engineer, Confluence & AI Enablement",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4252,
+    "correct": false
+  },
+  {
+    "text": "Title: Staff Cloud Support Engineer\n\nStaff Cloud Support Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1303,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer - Notifications\n\nSenior Software Engineer - Notifications",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.5309,
+    "correct": false
+  },
+  {
+    "text": "Title: Platform Engineer 2\n\nPlatform Engineer 2",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2851,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr. Workday Solutions Architect, HCM and Talent\n\nSr. Workday Solutions Architect, HCM and Talent",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1477,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Engineer- Analog Design (High-Speed Interfaces)\n\nPrincipal Engineer- Analog Design (High-Speed Interfaces)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0178,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Package SIPI Engineer\n\nSenior Package SIPI Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2668,
+    "correct": false
+  },
+  {
+    "text": "Title: Engineer 3 - Sr Engineer\n\nEngineer 3 - Sr Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3547,
+    "correct": true
+  },
+  {
+    "text": "Title: Jr. Software Engineer\n\nJr. Software Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2267,
+    "correct": false
+  },
+  {
+    "text": "Title: Software Engineer, Python (Messaging)\n\nSoftware Engineer, Python (Messaging)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6334,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr. Security Engineer (Platform Security)\n\nSr. Security Engineer (Platform Security)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2948,
+    "correct": true
+  },
+  {
+    "text": "Title: Full-Stack Engineer 5 (Risk Tech)\n\nFull-Stack Engineer 5 (Risk Tech)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9913,
+    "correct": true
+  },
+  {
+    "text": "Title: Full Stack Engineer 4 (Enterprise Technology) - AWS, Java, Python, React, Agentic AI\n\nFull Stack Engineer 4 (Enterprise Technology) - AWS, Java, Python, React, Agentic AI",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.974,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior AI Applications Engineer, Finance\n\nSenior AI Applications Engineer, Finance",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7392,
+    "correct": true
+  },
+  {
+    "text": "Title: AI Translator\n\nAI Translator",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4331,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Software Engineer (C++)\n\nSenior Software Engineer (C++)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1062,
+    "correct": true
+  },
+  {
+    "text": "Title: Strategic Solutions Engineer\n\nStrategic Solutions Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2408,
+    "correct": true
+  },
+  {
+    "text": "Title: Operations Engineer II, Applied AI (Starlink Regulatory) \n\nOperations Engineer II, Applied AI (Starlink Regulatory) ",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8795,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer - Travel FX App\n\nLead Engineer - Travel FX App",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0012,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer Intern\n\nSoftware Engineer Intern",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.083,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Associate, Data Scientist - Credit Line Increase Program\n\nSenior Associate, Data Scientist - Credit Line Increase Program",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0293,
+    "correct": true
+  },
+  {
+    "text": "Title: [Job -  32961] AI System Architect, Brazil\n\n[Job -  32961] AI System Architect, Brazil",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.885,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Solutions Engineer - Nordics Geo\n\nSenior Solutions Engineer - Nordics Geo",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1666,
+    "correct": false
+  },
+  {
+    "text": "Title: Data Engineer 5B\n\nData Engineer 5B",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.486,
+    "correct": true
+  },
+  {
+    "text": "Title: AI-Native Game Dev or Artist\n\nAI-Native Game Dev or Artist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0091,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior IT Service Engineer (m/f/d)\n\nSenior IT Service Engineer (m/f/d)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1994,
+    "correct": true
+  },
+  {
+    "text": "Title: US Compliance Auditor - AI Agent\n\nUS Compliance Auditor - AI Agent",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2388,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer, Emerging Experiences\n\nStaff Software Engineer, Emerging Experiences",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.5706,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Backend Kotlin / Java Software Engineer - Client Alliance (m/f/x) \n\nSenior Backend Kotlin / Java Software Engineer - Client Alliance (m/f/x) ",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7868,
+    "correct": false
+  },
+  {
+    "text": "Title: Senior Forward Deployed Engineer\n\nSenior Forward Deployed Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6812,
+    "correct": true
+  },
+  {
+    "text": "Title: Programme Manager (Forward Deployed Engineering)\n\nProgramme Manager (Forward Deployed Engineering)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0517,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior AI Software Engineer - Payments Group\n\nSenior AI Software Engineer - Payments Group",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2161,
+    "correct": false
+  },
+  {
+    "text": "Title: Join our Machine Learning Talent Network\n\nJoin our Machine Learning Talent Network",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4352,
+    "correct": false
+  },
+  {
+    "text": "Title: Sr. Battery Controls Engineer\n\nSr. Battery Controls Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0128,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer I, SupportHub\n\nSenior Software Engineer I, SupportHub",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6739,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Software Engineer II\n\nSenior Software Engineer II",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2124,
+    "correct": true
+  },
+  {
+    "text": "Title: (Senior) Software Engineer \u2013 Application Framework (m/f/d)\n\n(Senior) Software Engineer \u2013 Application Framework (m/f/d)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.759,
+    "correct": true
+  },
+  {
+    "text": "Title: Research Engineer\n\nResearch Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.8876,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Field Engineer, Retail\n\nSenior Field Engineer, Retail",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9209,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead RF Engineer (Prism)\n\nLead RF Engineer (Prism)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0636,
+    "correct": true
+  },
+  {
+    "text": "Title: AI Native Growth Marketer, Noa Notes (PLG)\n\nAI Native Growth Marketer, Noa Notes (PLG)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1599,
+    "correct": true
+  },
+  {
+    "text": "Title: AI Workflow Automation Specialist\n\nAI Workflow Automation Specialist",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1257,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior QA Automation Engineer\n\nSenior QA Automation Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0901,
+    "correct": true
+  },
+  {
+    "text": "Title: Full stack Engineer 4A\n\nFull stack Engineer 4A",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.9026,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Systems Engineer\n\nPrincipal Systems Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.0828,
+    "correct": true
+  },
+  {
+    "text": "Title: Associate Data Engineer\n\nAssociate Data Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2848,
+    "correct": false
+  },
+  {
+    "text": "Title: AI Developer\n\nAI Developer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.384,
+    "correct": true
+  },
+  {
+    "text": "Title: Principal Software Engineer\n\nPrincipal Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1504,
+    "correct": true
+  },
+  {
+    "text": "Title: Research Scientist - Colorectal\n\nResearch Scientist - Colorectal",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2304,
+    "correct": true
+  },
+  {
+    "text": "Title: Forward Deployed Engineer - Life Sciences & Chemicals\n\nForward Deployed Engineer - Life Sciences & Chemicals",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.6161,
+    "correct": true
+  },
+  {
+    "text": "Title: Software Engineer, Object storage (RING, ADI, ARTESCA)\n\nSoftware Engineer, Object storage (RING, ADI, ARTESCA)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4213,
+    "correct": true
+  },
+  {
+    "text": "Title: Sr. Software Engineer \n\nSr. Software Engineer ",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.3413,
+    "correct": true
+  },
+  {
+    "text": "Title: Member of Technical Staff\n\nMember of Technical Staff",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.7131,
+    "correct": true
+  },
+  {
+    "text": "Title: Senior Systems Engineer - Digital Systems\n\nSenior Systems Engineer - Digital Systems",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.051,
+    "correct": true
+  },
+  {
+    "text": "Title: AI deployment engineer (UK)\n\nAI deployment engineer (UK)",
+    "true_label": "RELEVANT",
+    "predicted_label": "RELEVANT",
+    "relevant_probability": 0.825,
+    "correct": true
+  },
+  {
+    "text": "Title: Research Engineer (Rendering/Graphics)\n\nResearch Engineer (Rendering/Graphics)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.4491,
+    "correct": true
+  },
+  {
+    "text": "Title: Lead Engineer (Philippines)\n\nLead Engineer (Philippines)",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.077,
+    "correct": true
+  },
+  {
+    "text": "Title: Staff Software Engineer\n\nStaff Software Engineer",
+    "true_label": "RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.1261,
+    "correct": false
+  },
+  {
+    "text": "Title: C++ Software Engineer\n\nC++ Software Engineer",
+    "true_label": "NOT_RELEVANT",
+    "predicted_label": "NOT_RELEVANT",
+    "relevant_probability": 0.2685,
+    "correct": true
+  }
+]

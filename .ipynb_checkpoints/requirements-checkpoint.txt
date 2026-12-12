@@ -1,0 +1,13 @@
+beautifulsoup4>=4.15.0
+datasets>=5.2.0
+duckdb>=2.0.1
+fastapi[standard]>=0.162.2
+google-api-python-client>=2.140
+google-auth-httplib2>=0.2
+google-auth-oauthlib>=1.2
+huggingface-hub>=2.4.0
+openai>=1.40
+playwright>=1.65.2
+pypdf>=7.1.0
+pyyaml
+sentence-transformers>=6.3.0
